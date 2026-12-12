@@ -1,0 +1,24 @@
+{
+	"schemaVersion": 1,
+	"id": "prismclient",
+	"version": "${version}",
+	"name": "Prism Client",
+	"description": "Visual-only client: animated main menu and a HUD info bar. No gameplay advantages.",
+	"authors": [],
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"dev.prism.PrismClient"
+		]
+	},
+	"mixins": [
+		"prismclient.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~26.1",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
