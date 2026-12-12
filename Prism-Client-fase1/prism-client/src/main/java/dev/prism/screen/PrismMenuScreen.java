@@ -43,7 +43,7 @@ public class PrismMenuScreen extends Screen {
 		this.entries.clear();
 		this.entries.add(new Entry("Singleplayer", () -> this.minecraft.setScreen(new SelectWorldScreen(this))));
 		this.entries.add(new Entry("Multiplayer", () -> this.minecraft.setScreen(new JoinMultiplayerScreen(this))));
-		this.entries.add(new Entry("Minecraft Settings", () -> this.minecraft.setScreen(new OptionsScreen(this, this.minecraft.options))));
+		this.entries.add(new Entry("Minecraft Settings", () -> this.minecraft.setScreen(new OptionsScreen(this, this.minecraft.options, false)))));
 		this.entries.add(new Entry("Client", () -> this.minecraft.setScreen(new ClientSettingsScreen(this))));
 		this.entries.add(new Entry("Quit Game", () -> this.minecraft.stop()));
 
